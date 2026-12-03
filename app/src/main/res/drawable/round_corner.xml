@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <!--make a gradient background-->
+            <gradient android:angle="90" android:centerColor="@color/quiz_card_bg" android:endColor="@color/quiz_card_bg" android:gradientRadius="90" android:startColor="@color/quiz_card_bg" android:type="linear" />
+            <!--apply a border around button-->
+            <stroke android:width="0.4dp" android:color="@color/quiz_border" />
+            <!-- make the button corners rounded-->
+            <corners android:radius="@dimen/_9sdp" />
+        </shape>
+    </item>
+</selector>

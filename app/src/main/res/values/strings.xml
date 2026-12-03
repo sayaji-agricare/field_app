@@ -1,0 +1,361 @@
+<resources>
+    <string name="app_name">Rongo Field Assistant</string>
+
+    <string name="notification_channel_id">99</string>
+    <string name="app_notification_channel_id">81</string>
+
+    <integer-array name="material_colors">
+        <item>@color/material_red</item>
+        <item>@color/material_green</item>
+        <item>@color/material_blue</item>
+        <item>@color/material_yellow</item>
+    </integer-array>
+
+    <string name="strYear">y</string>
+    <string name="strMonth">mo</string>
+    <string name="strDay">d</string>
+    <string name="strHour">h</string>
+    <string name="strMinute">m</string>
+    <string name="strSecond">s</string>
+    <string name="strS">s</string>
+    <string name="strAgo">ago</string>
+    <string name="strJustNow">just now</string>
+
+    <string name="wifi">Wifi</string>
+    <string name="mobile_data">Mobile data</string>
+    <string name="settings">Settings</string>
+
+    <string name="str_mark_field_boundaries">Mark Field Boundaries</string>
+    <string name="no_connection">No Internet connection!</string>
+    <string name="str_load_title_msg">Please wait...</string>
+    <string name="str_field_assist">Field Assistant</string>
+    <string name="str_phone_number_verify">Verify phone number</string>
+    <string name="str_otp_text">4-digit OTP has been sent to your phone! Please enter the OTP above!</string>
+    <string name="str_verify">Verify</string>
+    <string name="str_otp_nahi_mila">Did not receive the OTP?</string>
+    <string name="str_behtar_kheti">Better farming, better earnings</string>
+    <string name="str_salah_dekhe">View advice</string>
+    <string name="str_4_digit_otp">Enter the 4-digit OTP</string>
+    <string name="str_number_badle">Change number</string>
+    <string name="str_phir_se_otp">Resend OTP</string>
+    <string name="str_feedback">Feedback</string>
+    <string name="str_abhi_nahi">Not now</string>
+    <string name="str_readmore">Read more</string>
+    <string name="str_apni_patikriya_likhe">Please write your feedback</string>
+    <string name="str_thank_for_invite">Thank you for sending the invitation!</string>
+    <string name="str_please_enter_name">Please enter your name</string>
+    <string name="please_enter_your_number">Please enter your phone number</string>
+    <string name="str_please_enter_you_number">Please enter your phone number</string>
+    <string name="str_please_enter_valid_number">Please enter a valid phone number</string>
+    <string name="str_please_enter_otp">Please enter your 4-digit OTP</string>
+    <string name="str_please_enter_valid_otp">Invalid OTP, please enter the correct one</string>
+    <string name="str_internet_r">Internet connection required</string>
+    <string name="str_inyternet_r1">Please check your internet connection</string>
+    <string name="str_kisan_share_jode">Connect farmer friends to Rongo</string>
+    <string name="str_try_again">Try again</string>
+    <string name="str_feedback_edittext">Please write your feedback</string>
+    <string name="str_darj_kare">Submit</string>
+    <string name="str_how_to_use">How To Use</string>
+    <string name="str_enter_your_issue">Enter your issue.</string>
+    <string name="str_our_team_will_review_your_report_and_get_back_to_you_as_soon_as_possible">Our team will review your report and get back to you as soon as possible.</string>
+    <string name="str_login_now">Login Now</string>
+    <string name="str_verify_otp">Verify OTP</string>
+    <string name="str_enter_your_phone_number">Enter your phone number.</string>
+    <string name="str_enter_your_valid_phone_number">Enter your valid phone number.</string>
+    <string name="str_welcome">"Welcome "</string>
+    <string name="str_select_your_boundaries">Select your boundaries</string>
+    <string name="str_select_district">Select District</string>
+    <string name="str_select_taluka">Select Taluka</string>
+    <string name="str_select_gram_panchayat">Select Gram Panchayat</string>
+    <string name="str_select_village">Select Village</string>
+    <string name="str_enter_farmer_name">Enter farmer Name.</string>
+    <string name="str_enter_primary_phone_number">Enter Primary Phone Number.</string>
+    <string name="str_plot">"Plot "</string>
+    <string name="str_enter_survey_number">Enter Survey Number</string>
+    <string name="str_enter_plot_name">Enter Plot Name</string>
+    <string name="str_enter_field_acreage">Enter Field Acreage</string>
+    <string name="str_select_sowing_date">Select Sowing Date</string>
+    <string name="str_select_variety">Select Variety</string>
+    <string name="str_enter_farm_location">Enter Farm Location</string>
+    <string name="str_saved">Saved (</string>
+    <string name="str_point">" Point)"</string>
+    <string name="str_select_crop">Select Crop</string>
+    <string name="str_submit">Submit</string>
+    <string name="str_survey_number">Survey Number</string>
+    <string name="str_plot_name">Plot Name</string>
+    <string name="str_crop_name">Crop Name</string>
+    <string name="str_variety_duration">Variety Duration</string>
+    <string name="str_field_acreage">Field Acreage</string>
+    <string name="str_sowing_date">Sowing Date</string>
+    <string name="str_remark">Remark</string>
+    <string name="str_enter_remark">Enter Remark</string>
+    <string name="str_field_boundaries">Field Boundaries</string>
+    <string name="str_pending">Pending</string>
+    <string name="str_report_submit">Report Submit</string>
+    <string name="str_facing_a_problem">Facing a problem?</string>
+    <string name="str_we_re_sorry_a_to_hear_that_you_re_experiencing_ad_issue">We\'re sorry to hear that you\'re experiencing an issue.</string>
+    <string name="str_what_went_wrong">What went wrong?</string>
+    <string name="str_tutorial_video">Tutorial Video</string>
+    <string name="str_next"><u>Next</u></string>
+    <string name="str_survey_data">Survey Data</string>
+    <string name="str_no_data_available">No Data Available</string>
+    <string name="str_let_s_take_a_quiz">Let\'s take a quiz</string>
+    <string name="str_let_s_start">Let\'s Start</string>
+    <string name="str_setting">Setting</string>
+    <string name="str_first_name">First Name</string>
+    <string name="str_last_name">Last Name</string>
+    <string name="str_phone_number">Phone Number</string>
+    <string name="str_email_address">Email Address</string>
+    <string name="str_language">Language</string>
+    <string name="str_tutorial">Tutorial</string>
+    <string name="str_report_an_issue">Report an issue</string>
+    <string name="str_logout">Logout</string>
+    <string name="str_enter_10_digit_phone_number">Enter 10 Digit Phone Number</string>
+    <string name="str_enter_phone_number">Enter Phone Number</string>
+    <string name="str_enter_4_digit_otp">Enter 4 Digit OTP</string>
+    <string name="str_rongo">रोंगो</string>
+    <string name="str_add_farmer">Add Farmer</string>
+    <string name="str_today_s_history">Today\'s History</string>
+    <string name="str_sync_now"><u>Sync Now</u></string>
+    <string name="str_data_sync_is_in_progress">Data sync is in progress...</string>
+    <string name="str_clear">Clear</string>
+    <string name="str_listen">Listen</string>
+    <string name="str_add_new_farmer">Add New Farmer</string>
+    <string name="str_survey_location_details">Survey Location Details</string>
+    <string name="str_personal_details">Personal Details</string>
+    <string name="str_field_details">Field Details</string>
+    <string name="str_district">District</string>
+    <string name="str_taluka">Taluka</string>
+    <string name="str_gram_panchayat">Gram Panchayat</string>
+    <string name="str_village">Village</string>
+    <string name="str_farmer_name">Farmer Name</string>
+    <string name="str_primary_phone_number">Primary Phone Number</string>
+    <string name="str_secondary_phone_number_2">Secondary Phone Number</string>
+    <string name="str_enter_secondary_phone_number_2">Enter Secondary Phone Number</string>
+    <string name="str_address">Address</string>
+    <string name="str_enter_address">Enter Address</string>
+    <string name="str_plot_details">Plot details</string>
+    <string name="str_add_more">Add More</string>
+    <string name="str_are_you_sure_submit">Are you sure you want to submit?</string>
+    <string name="str_add_plot">+ Add Plot</string>
+    <string name="str_submit_plot">Submit Data</string>
+    <string name="str_records">Records</string>
+    <string name="str_please_answer_all_questions_before_submitting">Please answer all questions before submitting</string>
+    <string name="str_sampled_registration">Sampled Registration</string>
+    <string name="str_enter_sampled_registration">Enter Sampled Registration</string>
+    <string name="str_farmer_details">Farmer Details</string>
+    <string name="str_start_new_survey">Start New Survey</string>
+    <string name="str_past_survey">Past Survey</string>
+    <string name="str_search">Search</string>
+    <string name="str_no_farmer_found_create_a_new_one">No farmer record found.</string>
+    <string name="str_view"><u>View</u></string>
+    <string name="str_get_district_survey_map">Get District Survey Map</string>
+    <string name="str_survey_map">Survey Data</string>
+    <string name="str_download_survey_map">Download Survey Map</string>
+    <string name="str_select_area_unit">Select Area Unit</string>
+    <string name="str_crop">"Crop "</string>
+    <string name="str_more_crop">More Crop</string>
+    <string name="str_field_size">Field Size</string>
+    <string name="str_area_unit">Area Unit</string>
+    <string name="str_village_gp_survey_map">Village_GP Survey Map</string>
+    <string name="str_crop_details">Crop Details</string>
+    <string name="str_enter_crop_name">Enter Crop Name</string>
+    <string name="str_survey_map_is_downloading">Survey Map is Downloading...</string>
+    <string name="str_view_district_survey_map">View District Survey Map</string>
+    <string name="str_download_survey_data">Download Survey Data</string>
+    <string name="str_get_district_survey_data">Get District Survey Data</string>
+    <string name="str_view_land_record">Land Record</string>
+    <string name="str_available_land_data">Available Land Data</string>
+    <string name="str_available_survey_map">Available Survey Map</string>
+    <string name="str_survey_data_is_downloading">Survey Data is Downloading...</string>
+    <string name="str_download_failed_please_try_again">Download failed, Please try again.</string>
+    <string name="str_no_app_found_to_open_this_file">No app found to open this file</string>
+    <string name="str_enter_cultivated_area">Enter Cultivated area</string>
+    <string name="str_cultivated_area">Cultivated Area</string>
+    <string name="str_available_data_offline">Available Offline Data</string>
+    <string name="str_farmer_survey_data">Farmer Survey Data</string>
+    <string name="str_downloading_excel_file">Downloading Excel File</string>
+    <string name="str_land_record">Land Record</string>
+    <string name="str_download">Download</string>
+    <string name="str_get_survey_data">Get Survey Data</string>
+    <string name="str_location_details">Location Details</string>
+    <string name="str_add_crop">Add Crop</string>
+    <string name="str_add_plot_text">Add Plot</string>
+    <string name="str_enter_number_survey_no">Enter Number/Survey No</string>
+    <string name="str_save_boundaries">Save Boundaries</string>
+
+    <string name="type_to_search">Type to Search</string>
+    <string name="string_item_name">Item Name</string>
+    <string name="not_found">Not Found!</string>
+    <string name="single_item_selection_spinner">Single Item Selection Spinner</string>
+    <string name="multi_item_selection_spinner">Multi Item Selection Spinner</string>
+    <string name="select_all_button">Select All Button</string>
+    <string name="color_separation_in_row">Color Separation in Row</string>
+    <string name="search_edit_text">Search EditText</string>
+    <string name="limited_selection_limit_given_5">Limited Selection (Limit given 5)</string>
+    <string name="str_survey_map_text">Survey Map</string>
+    <string name="str_cadastral_map">Cadastral Map</string>
+    <string name="str_no_survey_data_found">No survey record found.</string>
+    <string name="str_select_location_to_search_farmer_by_survey_number">Select location to search farmer by survey number</string>
+    <string name="str_today_s_surveys">Today’s Surveys</string>
+    <string name="str_search_by_phone_number">Search by phone number</string>
+    <string name="str_search_by_survey_number">Search by survey number</string>
+    <string name="str_yes_delete">Yes, Delete</string>
+    <string name="str_cancel">Cancel</string>
+    <string name="str_delete_offline_survey_data_for_this_location">Delete offline survey data for this location.</string>
+    <string name="str_location_permission">Location Permission</string>
+    <string name="str_no_location">Location not available. Please enable your location.</string>
+    <string name="str_next_crop_name">Which crop are you going to plant in the next season?</string>
+    <string name="str_which_crop_will_you_sow_on_this_plot_next_season_rabi_2025">Which crop will you sow on this plot next season (Rabi 2025)?</string>
+    <string name="str_please_enter_the_farmers_field_survey_number_to_get_details">Please enter the farmers\' field survey number to get details.</string>
+    <string name="please_enter_the_phone_number_of_the_farmer_who_will_be_farming_on_this_land">Please enter the phone number of the farmer who will be farming on this land.</string>
+    <string name="please_fill_carefully_the_farmer_s_name_phone_number_and_address_as_per_the_land_record">Please fill carefully the farmer\'s name, phone number, and address as per the land record.</string>
+    <string name="please_enter_the_farmer_s_name_who_will_be_sowing_the_crop_on_this_field_even_apart_from_the_land_record">Please enter the farmer\'s name who will be sowing the crop on this field, even apart from the land record.</string>
+    <string name="please_enter_the_phone_number_of_the_farmer_who_will_be_farming_on_this_land_so_the_farmer_gets_the_advisory_directly_through_text_message">Please enter the phone number of the farmer who will be farming on this land, so the farmer gets the advisory directly through text message.</string>
+    <string name="please_enter_another_phone_number_of_the_farmer">Please enter another phone number of the farmer.</string>
+    <string name="please_enter_the_address_of_the_farmer_s_residence">Please enter the address of the farmer\'s residence.</string>
+    <string name="please_fill_in_carefully_the_district_taluka_gram_panchayat_and_village_name_as_per_the_land_record_only">Please fill in carefully the district, taluka, Gram panchayat, and village name as per the land record only.</string>
+    <string name="please_enter_the_district_name_of_the_farming_field_not_a_farmer_s_residence_address_district_name_be_careful_when_the_farmer_s_field_and_residence_are_in_different_districts">Please enter the District name of the farming field. (Not a farmer\'s residence address district name, be careful when the farmer\'s field and residence are in different districts).</string>
+    <string name="please_enter_the_taluka_name_of_the_farming_field">Please enter the Taluka name of the farming field.</string>
+    <string name="please_enter_the_gram_panchayat_name_of_the_farming_field">Please enter the Gram Panchayat name of the farming field.</string>
+    <string name="please_enter_the_village_name_of_the_field">Please enter the Village name of the field.</string>
+    <string name="you_will_be_filling_in_farmers_field_data_based_on_the_survey_number_with_either_single_or_multiple_plots">You will be filling in farmers’ field data, based on the survey number, with either single or multiple plots.</string>
+    <string name="you_will_be_filling_in_crop_details_like_crop_name_variety_sowing_date_and_cultivated_area_either_single_or_multiple_crops_based_on_plots">You will be filling in crop details like crop name, variety, sowing date, and cultivated area, either single or multiple crops, based on plots.</string>
+    <string name="please_enter_the_field_survey_number">Please enter the field survey number.</string>
+    <string name="please_enter_the_plot_number_if_the_field_survey_number_farm_divided_in_two_or_more_plots">Please enter the plot number if the field survey number farm divided in two or more plots.</string>
+    <string name="please_enter_the_crop_name_which_farmer_will_be_sown_on_this_same_plot_after_harvesting_the_current_cop">Please enter the crop name, which farmer will be sown on this same plot, after harvesting the current cop.</string>
+    <string name="here_you_can_mark_field_boundaries_with_the_four_corner_points_of_plots_and_it_will_be_repeated_multiple_times_when_plots_are_more_than_one">Here, you can mark field boundaries with the four corner points of plots, and it will be repeated multiple times when plots are more than one.</string>
+    <string name="please_right_here_anything_other_which_are_not_mentioned_above_related_to_this_current_survey_plot">Please right here, anything other which are not mentioned above, related to this current survey plot.</string>
+    <string name="enter_the_crop_name_plot_wise">Enter the crop name, plot-wise.</string>
+    <string name="enter_the_variety_duration_based_on_short_medium_or_long_plot_wise">Enter the variety duration based on short, medium, or long, plot-wise.</string>
+    <string name="enter_the_sowing_date_of_sown_crops_and_even_plan_to_sow_crops_in_a_few_days_or_months_after">Enter the sowing date of sown crops, and even plan to sow crops in a few days or months after.</string>
+    <string name="please_enter_the_cultivated_area">Please enter the cultivated area.</string>
+    <string name="please_select_and_mark_the_area_unit_either_bigha_acre_guntha_or_hectacre">Please select and mark the area unit, either Bigha, Acre, Guntha, or Hectacre.</string>
+
+    <string-array name="mood_array">
+        <item>Accepted</item>
+        <item>Accomplished</item>
+        <item>Aggravated</item>
+        <item>Alone</item>
+        <item>Amused</item>
+        <item>Angry</item>
+        <item>Annoyed</item>
+        <item>Anxious</item>
+        <item>Apathetic</item>
+        <item>Ashamed</item>
+        <item>Awake</item>
+        <item>Bewildered</item>
+        <item>Bitchy</item>
+        <item>Bittersweet</item>
+        <item>Blah</item>
+        <item>Blank</item>
+        <item>Blissful</item>
+        <item>Bored</item>
+        <item>Bouncy</item>
+        <item>Calm</item>
+        <item>Cheerful</item>
+        <item>Chipper</item>
+        <item>Cold</item>
+        <item>Complacent</item>
+        <item>Confused</item>
+        <item>Content</item>
+        <item>Cranky</item>
+        <item>Crappy</item>
+        <item>Crazy</item>
+        <item>Crushed</item>
+        <item>Curious</item>
+        <item>Cynical</item>
+        <item>Dark</item>
+        <item>Depressed</item>
+        <item>Determined</item>
+        <item>Devious</item>
+        <item>Dirty</item>
+        <item>Disappointed</item>
+        <item>Discontent</item>
+        <item>Ditzy</item>
+        <item>Dorky</item>
+        <item>Drained</item>
+        <item>Drunk</item>
+        <item>Ecstatic</item>
+        <item>Energetic</item>
+        <item>Enraged</item>
+        <item>Enthralled</item>
+        <item>Envious</item>
+        <item>Exanimate</item>
+        <item>Excited</item>
+        <item>Exhausted</item>
+        <item>Flirty</item>
+        <item>Frustrated</item>
+        <item>Full</item>
+        <item>Geeky</item>
+        <item>Giddy</item>
+        <item>Giggly</item>
+        <item>Gloomy</item>
+        <item>Good</item>
+        <item>Grateful</item>
+        <item>Groggy</item>
+        <item>Grumpy</item>
+        <item>Guilty</item>
+        <item>Happy</item>
+        <item>High</item>
+        <item>Hopeful</item>
+        <item>Hot</item>
+        <item>Hungry</item>
+        <item>Hyper</item>
+        <item>Impressed</item>
+        <item>Indescribable</item>
+        <item>Indifferent</item>
+        <item>Infuriated</item>
+        <item>Irate</item>
+        <item>Irritated</item>
+        <item>Jealous</item>
+        <item>Jubilant</item>
+        <item>Lazy</item>
+        <item>Lethargic</item>
+        <item>Listless</item>
+        <item>Lonely</item>
+        <item>Loved</item>
+        <item>Mad</item>
+        <item>Melancholy</item>
+        <item>Mellow</item>
+        <item>Mischievous</item>
+        <item>Moody</item>
+        <item>Morose</item>
+        <item>Naughty</item>
+        <item>Nerdy</item>
+        <item>NotSpecified</item>
+        <item>Numb</item>
+        <item>Okay</item>
+        <item>Optimistic</item>
+        <item>Peaceful</item>
+        <item>Pessimistic</item>
+        <item>Pissedoff</item>
+        <item>Pleased</item>
+        <item>Predatory</item>
+        <item>Quixotic</item>
+        <item>Recumbent</item>
+        <item>Refreshed</item>
+        <item>Rejected</item>
+        <item>Rejuvenated</item>
+        <item>Relaxed</item>
+        <item>Relieved</item>
+        <item>Restless</item>
+        <item>Rushed</item>
+        <item>Sad</item>
+        <item>Satisfied</item>
+        <item>Shocked</item>
+        <item>Sick</item>
+        <item>Silly</item>
+        <item>Sleepy</item>
+        <item>Smart</item>
+        <item>Stressed</item>
+        <item>Surprised</item>
+        <item>Sympathetic</item>
+        <item>Thankful</item>
+        <item>Tired</item>
+        <item>Touched</item>
+        <item>Uncomfortable</item>
+        <item>Weird</item>
+    </string-array>
+
+</resources>

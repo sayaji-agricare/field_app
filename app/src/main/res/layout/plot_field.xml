@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:background="@drawable/round_view_grey"
+        android:orientation="vertical"
+        android:padding="@dimen/_9sdp">
+
+        <ImageView
+            android:id="@+id/ivPlotDelete"
+            android:layout_width="@dimen/_22sdp"
+            android:layout_height="@dimen/_22sdp"
+            android:layout_gravity="right"
+            android:src="@mipmap/delete"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/llPlotTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_layout"
+            android:orientation="vertical"
+            android:padding="@dimen/_2sdp"
+            android:visibility="gone">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvSurveyNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableRight="@mipmap/edit"
+                android:padding="@dimen/_4sdp"
+                android:text="@string/str_survey_number"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="normal" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvPlotName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_5sdp"
+                android:text="@string/str_plot_name"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="normal" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llPlotEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableRight="@drawable/attric"
+                android:drawablePadding="@dimen/_2sdp"
+                android:padding="@dimen/_4sdp"
+                android:text="@string/str_survey_number"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <AutoCompleteTextView
+                    android:id="@+id/survey_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edittext_rect"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:gravity="center|left"
+                    android:hint="@string/str_enter_survey_number"
+                    android:imeOptions="actionNext"
+                    android:inputType="textMultiLine"
+                    android:minHeight="@dimen/_35sdp"
+                    android:padding="@dimen/_5sdp"
+                    android:text=""
+                    android:textColorHint="@color/border_color" />
+
+            </RelativeLayout>
+
+            <Spinner
+                android:id="@+id/spinnerKeys"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_29sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:background="@null"
+                android:gravity="center|left"
+                android:overlapAnchor="false"
+                android:textColor="@color/ekad"
+                android:textColorHint="@color/ekad"
+                android:visibility="gone" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableRight="@drawable/attric"
+                android:drawablePadding="@dimen/_2sdp"
+                android:padding="@dimen/_4sdp"
+                android:text="@string/str_plot_name"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/plot_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:background="@drawable/edittext_rect"
+                android:hint="@string/str_enter_plot_name"
+                android:imeOptions="actionNext"
+                android:inputType="textPhonetic"
+                android:paddingLeft="@dimen/_9sdp"
+                android:textColorHint="@color/border_color" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_22sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center|left"
+                android:text="@string/str_crop_details"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_16sdp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAddMoreCrop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/round_view_organge"
+                android:drawableLeft="@android:drawable/ic_input_add"
+                android:drawableTint="@color/bunai_yes"
+                android:gravity="center|left"
+                android:paddingLeft="@dimen/_4sdp"
+                android:paddingTop="@dimen/_2sdp"
+                android:paddingRight="@dimen/_9sdp"
+                android:paddingBottom="@dimen/_2sdp"
+                android:text="@string/str_add_crop"
+                android:textColor="@color/bunai_yes"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="normal" />
+
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/cropTab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <!-- Dynamic view area -->
+
+        <HorizontalScrollView
+            android:id="@+id/horizontalView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fadeScrollbars="true"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/cropContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_9sdp"
+                android:orientation="horizontal" />
+
+        </HorizontalScrollView>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvNextSeasonText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_4sdp"
+            android:text="@string/str_which_crop_will_you_sow_on_this_plot_next_season_rabi_2025"
+            android:textColor="@color/ekad"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/next_crop"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_35sdp"
+            android:background="@drawable/edittext_rect"
+            android:hint="@string/str_enter_crop_name"
+            android:imeOptions="actionNext"
+            android:maxLines="1"
+            android:paddingLeft="@dimen/_9sdp"
+            android:singleLine="true"
+            android:textColorHint="@color/border_color" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_4sdp"
+            android:text="@string/str_remark"
+            android:textColor="@color/ekad"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/remark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_rect"
+            android:hint="@string/str_enter_remark"
+            android:imeOptions="actionDone"
+            android:inputType="textImeMultiLine"
+            android:minHeight="@dimen/_52sdp"
+            android:paddingLeft="@dimen/_9sdp"
+            android:textColorHint="@color/border_color" />
+
+        <TextView
+            android:id="@+id/tvPlotLat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvPlotLong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

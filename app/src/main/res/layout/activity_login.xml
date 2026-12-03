@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+   <ScrollView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:fillViewport="true"
+       android:scrollbars="none">
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical">
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="@dimen/_52sdp"
+               android:orientation="vertical">
+
+               <ImageView
+                   android:id="@+id/ivLogo"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_gravity="center"
+                   android:src="@mipmap/rongo_logo" />
+
+               <androidx.appcompat.widget.AppCompatTextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_gravity="center"
+                   android:layout_marginTop="@dimen/_9sdp"
+                   android:gravity="center"
+                   android:padding="@dimen/_9sdp"
+                   android:text="@string/str_field_assist"
+                   android:textColor="@color/ekad"
+                   android:textSize="@dimen/_22sdp"
+                   android:textStyle="bold" />
+
+           </LinearLayout>
+
+           <androidx.appcompat.widget.AppCompatTextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center|left"
+               android:layout_marginTop="@dimen/_33sdp"
+               android:gravity="center|left"
+               android:padding="@dimen/_5sdp"
+               android:text="@string/str_enter_10_digit_phone_number"
+               android:textColor="@color/text_color"
+               android:textSize="@dimen/_14sdp" />
+
+           <EditText
+               android:id="@+id/phone_input"
+               android:layout_width="match_parent"
+               android:layout_height="@dimen/_42sdp"
+               android:background="@drawable/edittext_rect"
+               android:hint="@string/str_enter_phone_number"
+               android:imeOptions="actionDone"
+               android:inputType="phone"
+               android:padding="@dimen/_9sdp"
+               android:maxLength="10"
+               android:text=""
+               android:textColor="@color/ekad" />
+
+           <LinearLayout
+               android:id="@+id/llOTPView"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:orientation="vertical"
+               android:visibility="gone">
+
+               <androidx.appcompat.widget.AppCompatTextView
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_gravity="center|left"
+                   android:layout_marginTop="@dimen/_14sdp"
+                   android:gravity="center|left"
+                   android:padding="@dimen/_5sdp"
+                   android:text="@string/str_enter_4_digit_otp"
+                   android:textColor="@color/text_color"
+                   android:textSize="@dimen/_14sdp"
+                   android:visibility="visible" />
+
+               <com.fieldapp.otp.OtpView
+                   android:id="@+id/ediTextOTP"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:cursorVisible="true"
+                   android:focusable="true"
+                   android:focusedByDefault="true"
+                   android:gravity="center"
+                   android:imeOptions="actionDone"
+                   android:inputType="number"
+                   android:itemBackground="@drawable/edittext_rect"
+                   android:textColor="@color/ekad"
+                   android:textSize="@dimen/_17sdp"
+                   app:itemCount="4"
+                   app:itemHeight="@dimen/_50sdp"
+                   app:itemRadius="@dimen/_9sdp"
+                   app:itemSpacing="@dimen/_15sdp"
+                   app:itemWidth="@dimen/_50sdp"
+                   app:lineColor="@color/light_grey"
+                   app:viewType="rectangle" />
+
+           </LinearLayout>
+
+           <Button
+               android:id="@+id/login_btn"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_margin="@dimen/_22sdp"
+               android:background="@drawable/rounded_organge"
+               android:padding="@dimen/_4sdp"
+               android:text="@string/str_login_now"
+               android:textColor="@color/white"
+               android:textSize="@dimen/_14sdp" />
+
+       </LinearLayout>
+
+   </ScrollView>
+
+</LinearLayout>

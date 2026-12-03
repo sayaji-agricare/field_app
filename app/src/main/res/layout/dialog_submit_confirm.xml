@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_layout"
+    android:layout_width="@dimen/_222sdp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@drawable/round"
+    android:orientation="vertical"
+    android:padding="@dimen/_9sdp">
+
+    <!-- Close Button (X) -->
+    <ImageView
+        android:id="@+id/btn_close"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="end"
+        android:contentDescription="Close"
+        android:src="@mipmap/close" />
+
+    <!-- Message -->
+    <TextView
+        android:id="@+id/tv_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="@string/str_are_you_sure_submit"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_15sdp"
+        android:textStyle="bold" />
+
+    <!-- Buttons Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- Add Plot Button -->
+        <Button
+            android:id="@+id/btn_add_plot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:text="@string/str_add_plot"
+            android:textColor="@color/grayIconTint"
+            android:textSize="@dimen/_12sdp" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btn_submit_plot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/rounded_organge"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:text="@string/str_submit_plot"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/_12sdp" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,193 @@
+{
+  "Karnataka": {
+    "Chamarajanagar": {
+      "Chamarajanagar": {
+        "HONNALLI": [
+          "Vaddagalapura",
+          "Honnahalli",
+          "Narasamangala"
+        ],
+        "KOTHALAVADI": [
+          "Katnavadi",
+          "Sanegala",
+          "Devalapura",
+          "Uganedahundi",
+          "Kothalavadi"
+        ],
+        "UDIGALA": [
+          "Badagalapura",
+          "Udigala"
+        ],
+        "ARAKALAVADI": [
+          "Manchagundipura",
+          "Mudala Hosahalli",
+          "Linganapura"
+        ]
+      },
+      "Gundlupet": {
+        "TERAKANAMBI": [
+          "Terakanambi"
+        ],
+        "BELACHAVADI": [
+          "Guruvinapura",
+          "Lakkur"
+        ]
+      }
+    },
+    "Tumkur": {
+      "Tumkur": {
+        "HONNUDIKE": [
+          "Chikkahonnudike",
+          "Virupasandra",
+          "Arehalli",
+          "Buchanahalli",
+          "Gandhamachanahalli",
+          "Cholamballi",
+          "Honnudike"
+        ],
+        "HONASIGERE": [
+          "Honasigere",
+          "Mulukunte"
+        ],
+        "MASKAL": [
+          "Sasalu"
+        ],
+        "NAGAVALLI": [
+          "Lakkenahalli"
+        ],
+        "HARALURU": [
+          "Neeralapura",
+          "Inapura",
+          "Gunigollahalli",
+          "Kothigegollahalli",
+          "Haralur",
+          "Byrasandra",
+          "Siddapura",
+          "Kethohalli",
+          "Kowthamaranahalli"
+        ],
+        "HOLAKAL": [
+          "Banavara",
+          "Holakallu",
+          "Hullenahalli",
+          "Naruganahalli"
+        ],
+        "K.PALASANDRA": [
+          "Honnenahalli"
+        ]
+      }
+    },
+    "Chitradurga": {
+      "Holalkere": {
+        "BIDARAKERE": [
+          "Muddapura"
+        ],
+        "TUPPADAHALLI": [
+          "Singenahalli",
+          "Thuppadahalli",
+          "Kanivehalli",
+          "Rangaiahnadurga Kaval"
+        ]
+      }
+    },
+    "Koppal": {
+      "Koppal": {
+        "BISARALLI": [
+          "Bisarhalli",
+          "Mainahalli",
+          "Bikanhalli"
+        ],
+        "BETAGERI": [
+          "Betgera"
+        ],
+        "KATHARAKI GUDLANUR": [
+          "Dombarhalli",
+          "Belur"
+        ],
+        "HIRESINDHOGI": [
+          "Hiresindogi"
+        ]
+      }
+    },
+    "Gadag": {
+      "Gadag": {
+        "Betigeri": [
+          "Betigeri(Rural)"
+        ],
+        "NEERALAGI": [
+          "Benakanakoppa",
+          "Neeralagi",
+          "Nagasamudra"
+        ],
+        "HUYELAGOLA": [
+          "Chikkoppa",
+          "Kiritageri",
+          "Hirekoppa",
+          "Huilgol"
+        ],
+        "KALASAPUR": [
+          "Kalasapur"
+        ],
+        "HATALAGERI": [
+          "Narasapur"
+        ]
+      },
+      "Ron": {
+        "KURADAGI": [
+          "Yarebeleri",
+          "Kurudagi"
+        ],
+        "D.S.HADAGALI": [
+          "Gujmagadi"
+        ]
+      }
+    },
+    "Raichur": {
+      "Lingsugur": {
+        "UPPARNANDIHAL": [
+          "Uppar Nandihal",
+          "Killar Hatti"
+        ],
+        "KHAIRAWADGI": [
+          "Ashihal",
+          "Khairwadgi"
+        ],
+        "KACHAPUR": [
+          "Kachapur",
+          "Advibhavi (Mudgal)",
+          "Gundasagar"
+        ],
+        "BAYYAPUR": [
+          "Bommanhal",
+          "Baiyapur",
+          "Bhogapur",
+          "Bandisunkapur"
+        ],
+        "NAGARAL": [
+          "Nagarhal"
+        ]
+      }
+    },
+    "Bidar": {
+      "Aurad": {
+        "JAMBGI": [
+          "Wallepur",
+          "Kandgoal",
+          "Jambgi(B)",
+          "Maharajwadi"
+        ],
+        "WADGAON (D)": [
+          "Sorhalli",
+          "Khanapur",
+          "Wadgaon Deshmukh"
+        ],
+        "LADHA": [
+          "Alur(K)"
+        ],
+        "JOJNA": [
+          "Borgi (Janwada)"
+        ]
+      }
+    }
+  }
+}

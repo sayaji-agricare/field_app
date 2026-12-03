@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:orientation="vertical"
+        android:padding="@dimen/_9sdp">
+
+        <LinearLayout
+            android:id="@+id/llTipsView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_box_orange"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/_4sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/you_will_be_filling_in_farmers_field_data_based_on_the_survey_number_with_either_single_or_multiple_plots"
+                    android:textColor="@color/dark_grey"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivSpeaker"
+                    android:layout_width="@dimen/_33sdp"
+                    android:layout_height="@dimen/_33sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_4sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_9sdp"
+            android:orientation="horizontal"
+            android:padding="@dimen/_2sdp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="center|left"
+                android:text="@string/str_plot_details"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_16sdp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAddMorePlot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/round_view_organge"
+                android:drawableLeft="@android:drawable/ic_input_add"
+                android:drawableTint="@color/bunai_yes"
+                android:gravity="center|left"
+                android:paddingLeft="@dimen/_2sdp"
+                android:paddingTop="@dimen/_1sdp"
+                android:paddingRight="@dimen/_5sdp"
+                android:paddingBottom="@dimen/_1sdp"
+                android:text="@string/str_add_plot_text"
+                android:textColor="@color/bunai_yes"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="normal" />
+        </LinearLayout>
+
+        <!-- Dynamic Plot Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_9sdp"
+            android:orientation="vertical">
+
+            <!-- Plot Tabs -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/_4sdp">
+
+                <LinearLayout
+                    android:id="@+id/plotTabs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <!-- Plot Container -->
+            <FrameLayout
+                android:id="@+id/plotContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

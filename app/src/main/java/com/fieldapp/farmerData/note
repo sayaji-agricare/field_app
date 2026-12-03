@@ -1,0 +1,21 @@
+String jsonResponse = // your JSON string from API or file
+
+Gson gson = new Gson();
+Type type = new TypeToken<RootData>() {}.getType();
+RootData rootData = gson.fromJson(jsonResponse, type);
+
+// Looping through farmers
+for (String phoneNumber : rootData.keySet()) {
+    Map<String, Farmer> farmerMap = rootData.get(phoneNumber);
+
+    for (String farmerName : farmerMap.keySet()) {
+        Farmer farmer = farmerMap.get(farmerName);
+
+        Log.d("FarmerName", farmer.personalDetail.farmerName);
+        Log.d("Village", farmer.locationDetail.village);
+
+        for (FieldDetail plot : farmer.fieldDetail) {
+            Log.d("Plot", plot.plotName + " - " + plot.surveyNumber);
+        }
+    }
+}

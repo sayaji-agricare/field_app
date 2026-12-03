@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <!--make a gradient background-->
+            <gradient android:angle="90" android:centerColor="@color/grey_100"
+                android:endColor="@color/grey_100" android:gradientRadius="90"
+                android:startColor="@color/grey_100" android:type="linear" />
+            <!--apply a border around button-->
+            <stroke android:width="0.2dp" android:color="@color/grey_100" />
+            <!-- make the button corners rounded-->
+            <corners android:bottomLeftRadius="@dimen/_4sdp" android:bottomRightRadius="@dimen/_4sdp" android:topLeftRadius="@dimen/_4sdp" android:topRightRadius="@dimen/_4sdp" />
+        </shape>
+    </item>
+</selector>

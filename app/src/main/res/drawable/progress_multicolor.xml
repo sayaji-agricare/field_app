@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/gray_scale" />
+        </shape>
+    </item>
+
+    <!-- Secondary progress (optional) -->
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/bunai_yes" />
+            </shape>
+        </clip>
+    </item>
+
+    <!-- Primary progress with multi-color (gradient) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:centerColor="@color/bunai_yes"
+                    android:endColor="@color/bunai_yes"
+                    android:startColor="@color/bunai_yes"
+                    android:type="linear" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

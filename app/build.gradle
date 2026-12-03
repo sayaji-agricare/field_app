@@ -1,0 +1,148 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.fieldapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.fieldapp"
+        minSdk 21
+        targetSdk 34
+
+        multiDexEnabled true
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = ["room.schemaLocation": "$projectDir/schemas".toString()]
+            }
+        }
+
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+        release {
+            debuggable false
+
+            // Disables PNG crunching for the "release" build type.
+//            crunchPngs false
+
+            // Enables code shrinking, obfuscation, and optimization for only
+            // your project's release build type. Make sure to use a build
+            // variant with `debuggable false`.
+            minifyEnabled true
+
+            // Enables resource shrinking, which is performed by the
+            // Android Gradle plugin.
+//            shrinkResources true
+
+            // Includes the default ProGuard rules files that are packaged with
+            // the Android Gradle plugin. To learn more, go to the section about
+            // R8 configuration files.
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            multiDexKeepProguard file('multidex-config.pro')
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    flavorDimensions "default"
+    productFlavors {
+        development {
+            versionCode 1
+            versionName "2.1.0"
+
+            resValue "string", "domain", "http"
+//            resValue "string", "SERVER_URL", "://dev.rongoapp.in/openapi_field_dev/"
+            resValue "string", "SERVER_URL", "://rongoapp.in/openapi_field_v2/"
+            resValue "string", "filepath", "/Android/.android"
+            resValue "string", "filename", "androidjdebug.txt"
+            resValue "string", "place_key", "AIzaSyA5GdpX4lKwN-t8NvtUhK51PBgyI5X4eWk"
+        }
+
+        playstore {
+            versionCode 1
+            versionName "2.1.0"
+
+            resValue "string", "domain", "https"
+            resValue "string", "SERVER_URL", "://rongoapp.in/openapi_field_v2/"
+            resValue "string", "filepath", "/Android/.android"
+            resValue "string", "filename", "androidj.txt"
+            resValue "string", "place_key", "AIzaSyA5GdpX4lKwN-t8NvtUhK51PBgyI5X4eWk"
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        disable 'GoogleAppIndexingWarning'
+
+        // Turns off checks for the issue IDs you specify.
+        disable 'TypographyFractions', 'TypographyQuotes'
+        // Turns on checks for the issue IDs you specify. These checks are in
+        // addition to the default lint checks.
+        enable 'RtlHardcoded', 'RtlCompat', 'RtlEnabled'
+        // To enable checks for only a subset of issue IDs and ignore all others,
+        // list the issue IDs with the 'check' property instead. This property overrides
+        // any issue IDs you enable or disable using the properties above.
+        checkOnly 'NewApi', 'InlinedApi'
+        // If set to true, turns off analysis progress reporting by lint.
+        quiet true
+        // if set to true (default), stops the build if errors are found.
+        abortOnError false
+        // if true, only report errors.
+        ignoreWarnings true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core-splashscreen:1.0.1'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+
+    implementation 'com.google.maps:google-maps-services:0.2.5'
+    implementation 'com.google.maps.android:android-maps-utils:0.5+'
+    implementation 'com.google.android.gms:play-services-location:17.1.0'
+    implementation 'com.google.android.gms:play-services-maps:18.2.0'
+    implementation 'com.google.android.gms:play-services-auth:20.6.0'
+    implementation 'com.google.guava:guava:23.0'
+
+    implementation platform('com.google.firebase:firebase-bom:32.8.0')
+    implementation 'com.google.firebase:firebase-inappmessaging-display'
+    implementation 'com.google.firebase:firebase-dynamic-links'
+    implementation 'com.google.firebase:firebase-messaging:23.4.1'
+    implementation libs.viewpager2
+
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.13.0'
+    implementation 'com.github.bumptech.glide:okhttp3-integration:4.5.0'
+    implementation 'com.github.bumptech.glide:glide:4.13.0'
+
+    implementation 'com.squareup.retrofit2:retrofit:2.4.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.4.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.9.1'
+
+    implementation 'com.pierfrancescosoffritti.androidyoutubeplayer:core:13.0.0'
+
+    implementation 'com.makeramen:roundedimageview:2.3.0'
+    implementation 'com.nineoldandroids:library:2.4.0'
+    implementation 'com.intuit.sdp:sdp-android:1.0.3'
+    implementation 'com.karumi:dexter:6.1.0'
+    implementation 'org.jsoup:jsoup:1.13.1'
+
+    implementation 'android.arch.persistence.room:runtime:1.1.1'
+    annotationProcessor "android.arch.persistence.room:compiler:1.1.1"
+}

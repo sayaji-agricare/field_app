@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:fillViewport="true"
+    android:padding="@dimen/_4sdp"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/_4sdp">
+
+        <TextView
+            android:id="@+id/tvPersonalDetailEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/str_personal_details"
+            android:textColor="@color/ekad"
+            android:textSize="@dimen/_17sdp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/llTipsView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:background="@drawable/rounded_box_orange"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/_4sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/please_fill_carefully_the_farmer_s_name_phone_number_and_address_as_per_the_land_record"
+                    android:textColor="@color/dark_grey"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivSpeaker"
+                    android:layout_width="@dimen/_33sdp"
+                    android:layout_height="@dimen/_33sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_4sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- PERSONAL EDIT -->
+        <LinearLayout
+            android:id="@+id/llPersonalEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_14sdp"
+            android:background="@drawable/rounded_box_orange"
+            android:orientation="vertical"
+            android:padding="@dimen/_4sdp"
+            android:visibility="visible">
+
+            <EditText
+                android:id="@+id/farmer_name"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:background="@drawable/edittext_rect"
+                android:hint="@string/str_enter_farmer_name"
+                android:padding="@dimen/_9sdp" />
+
+            <LinearLayout
+                android:id="@+id/llFNameHintView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:id="@+id/tvFNVoice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/please_enter_the_farmer_s_name_who_will_be_sowing_the_crop_on_this_field_even_apart_from_the_land_record"
+                    android:textColor="@color/ekad"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivFNVoice"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/phone1"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="@dimen/_9sdp"
+                android:background="@drawable/edittext_rect"
+                android:hint="@string/str_enter_primary_phone_number"
+                android:padding="@dimen/_9sdp" />
+
+            <LinearLayout
+                android:id="@+id/llPNameHintView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:id="@+id/tvPNVoice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/please_enter_the_phone_number_of_the_farmer_who_will_be_farming_on_this_land_so_the_farmer_gets_the_advisory_directly_through_text_message"
+                    android:textColor="@color/ekad"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivPNVoice"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/phone2"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="@dimen/_9sdp"
+                android:background="@drawable/edittext_rect"
+                android:hint="@string/str_enter_secondary_phone_number_2"
+                android:padding="@dimen/_9sdp" />
+
+            <LinearLayout
+                android:id="@+id/llSPNameHintView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:id="@+id/tvSPNVoice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/please_enter_another_phone_number_of_the_farmer"
+                    android:textColor="@color/ekad"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivSPNVoice"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/address"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_69sdp"
+                android:layout_marginTop="@dimen/_9sdp"
+                android:background="@drawable/edittext_rect"
+                android:hint="@string/str_enter_address"
+                android:padding="@dimen/_9sdp" />
+
+            <LinearLayout
+                android:id="@+id/llAddressHintView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_4sdp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/bulb" />
+
+                <TextView
+                    android:id="@+id/tvAddressVoice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_2sdp"
+                    android:layout_marginRight="@dimen/_2sdp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:padding="@dimen/_2sdp"
+                    android:text="@string/please_enter_the_address_of_the_farmer_s_residence"
+                    android:textColor="@color/ekad"
+                    android:textSize="@dimen/hint_labels_text_size" />
+
+                <ImageView
+                    android:id="@+id/ivAddressVoice"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_gravity="top"
+                    android:padding="@dimen/_2sdp"
+                    android:src="@mipmap/img" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

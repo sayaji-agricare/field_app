@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/rlSubHeader"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_48sdp"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:padding="@dimen/_4sdp">
+
+        <LinearLayout
+            android:id="@+id/llCommunityBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/communityTab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|left"
+                android:layout_marginLeft="@dimen/_4sdp"
+                android:drawableLeft="@mipmap/aero"
+                android:drawablePadding="@dimen/_4sdp"
+                android:gravity="center|left"
+                android:padding="@dimen/_4sdp"
+                android:text="str_community_tab"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_14sdp" />
+
+            <View
+                android:id="@+id/viewCommunity"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_4sdp"
+                android:background="@color/bunai_yes"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llQuestionBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/expertSalahTab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|right"
+                android:layout_marginRight="@dimen/_2sdp"
+                android:drawableRight="@mipmap/aero"
+                android:drawablePadding="@dimen/_6sdp"
+                android:gravity="center|right"
+                android:padding="@dimen/_4sdp"
+                android:text="str_expert_salah_tab"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_14sdp" />
+
+            <View
+                android:id="@+id/viewPost"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_2sdp"
+                android:layout_marginRight="@dimen/_12sdp"
+                android:background="@color/bunai_yes"
+                android:visibility="gone" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

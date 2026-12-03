@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/round_view_grey"
+    android:orientation="vertical"
+    android:padding="@dimen/_7sdp">
+
+    <ImageView
+        android:id="@+id/ivCropDelete"
+        android:layout_width="@dimen/_22sdp"
+        android:layout_height="@dimen/_22sdp"
+        android:layout_gravity="right"
+        android:layout_marginLeft="@dimen/_5sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layout_marginRight="@dimen/_9sdp"
+        android:src="@mipmap/delete"
+        android:visibility="gone" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/attric"
+        android:drawablePadding="@dimen/_2sdp"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/str_crop_name"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/crop_name"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_35sdp"
+        android:background="@drawable/edittext_rect"
+        android:hint="@string/str_crop_name"
+        android:imeOptions="actionNext"
+        android:inputType="textPhonetic"
+        android:paddingLeft="@dimen/_9sdp"
+        android:textColorHint="@color/border_color" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_42sdp"
+        android:layout_gravity="center"
+        android:background="@drawable/rounded_view_boerder"
+        android:visibility="gone">
+
+        <Spinner
+            android:id="@+id/crop_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_36sdp"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/_3sdp"
+            android:background="@null"
+            android:gravity="center|left"
+            android:overlapAnchor="false"
+            android:textColor="@color/border_color"
+            android:textColorHint="@color/border_color" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:padding="@dimen/_9sdp"
+            android:src="@mipmap/down_arrow"
+            android:visibility="visible" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_4sdp"
+            android:background="@color/grayIconTint"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/attric"
+        android:drawablePadding="@dimen/_2sdp"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/str_variety_duration"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_39sdp"
+        android:layout_gravity="center"
+        android:background="@drawable/rounded_view_boerder"
+        android:visibility="visible">
+
+        <Spinner
+            android:id="@+id/duration_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/_3sdp"
+            android:background="@null"
+            android:gravity="center|left"
+            android:overlapAnchor="false"
+            android:textColor="@color/border_color"
+            android:textColorHint="@color/border_color" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:padding="@dimen/_9sdp"
+            android:src="@mipmap/down_arrow"
+            android:visibility="visible" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_4sdp"
+            android:background="@color/grayIconTint"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/attric"
+        android:drawablePadding="@dimen/_2sdp"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/str_sowing_date"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/sowing"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_35sdp"
+        android:background="@drawable/edittext_rect"
+        android:cursorVisible="false"
+        android:drawableLeft="@mipmap/calendar_black"
+        android:drawablePadding="@dimen/_9sdp"
+        android:editable="false"
+        android:focusable="false"
+        android:hint="@string/str_select_sowing_date"
+        android:inputType="text"
+        android:keepScreenOn="false"
+        android:paddingLeft="@dimen/_9sdp"
+        android:textColorHint="@color/border_color" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/attric"
+        android:drawablePadding="@dimen/_2sdp"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/str_cultivated_area"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/field_acreage"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_35sdp"
+        android:background="@drawable/edittext_rect"
+        android:hint="@string/str_cultivated_area"
+        android:imeOptions="actionNext"
+        android:inputType="numberDecimal"
+        android:maxLines="1"
+        android:paddingLeft="@dimen/_9sdp"
+        android:singleLine="true"
+        android:textColorHint="@color/border_color" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/attric"
+        android:drawablePadding="@dimen/_2sdp"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/str_area_unit"
+        android:textColor="@color/ekad"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_39sdp"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:background="@drawable/rounded_view_boerder"
+        android:visibility="visible">
+
+        <Spinner
+            android:id="@+id/unit_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/_3sdp"
+            android:background="@null"
+            android:gravity="center|left"
+            android:overlapAnchor="false"
+            android:textColor="@color/border_color"
+            android:textColorHint="@color/border_color" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:padding="@dimen/_9sdp"
+            android:src="@mipmap/down_arrow"
+            android:visibility="visible" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_4sdp"
+            android:background="@color/grayIconTint"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/llBountry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_14sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:background="@drawable/rounded_view_boerder"
+        android:minHeight="@dimen/_62sdp"
+        android:orientation="horizontal"
+        android:padding="@dimen/_5sdp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:src="@mipmap/farm_thumb" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/_9sdp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|left"
+                android:drawableRight="@drawable/attric"
+                android:drawablePadding="@dimen/_2sdp"
+                android:text="@string/str_field_boundaries"
+                android:textColor="@color/ekad"
+                android:textSize="@dimen/_14sdp" />
+
+            <TextView
+                android:id="@+id/tvBountry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:text="@string/str_pending"
+                android:textColor="@color/grayIconTint"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:id="@+id/tvFarmBountry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:textColor="@color/grayIconTint"
+                android:textSize="@dimen/_12sdp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvFarmSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:textColor="@color/grayIconTint"
+                android:textSize="@dimen/_12sdp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvFarmCreated"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:textColor="@color/grayIconTint"
+                android:textSize="@dimen/_12sdp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvFarmLat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvFarmLong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center|right"
+            android:layout_marginRight="@dimen/_9sdp"
+            android:src="@mipmap/nexts" />
+
+    </LinearLayout>
+
+</LinearLayout>
